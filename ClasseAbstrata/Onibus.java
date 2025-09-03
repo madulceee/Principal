@@ -1,0 +1,28 @@
+package ClasseAbstrata;
+
+public class Onibus extends Veiculos {
+	public Onibus(String placa, String cor, String modelo, int ano) {
+		super(placa, modelo, cor, ano);
+	}
+
+	@Override
+	public void acelerar() {
+		System.out.println("O carro está acelerando");
+	}
+
+	@Override
+	public void frear() {
+		System.out.println("O carro está freaindo");
+	}
+
+	@Override
+	public void virar() {
+		System.out.println("O carro está virando");
+	}
+
+	@Override
+	public void ligar() {
+		System.out.println("O carrp está ligando");
+	}
+
+}
